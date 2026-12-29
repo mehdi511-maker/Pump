@@ -1,8 +1,8 @@
 name = "pump-smart-control"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
-
+account_id = "1adb0c83263d15cf1f8eb9ef77b2fa6f"
 [[d1_databases]]
 binding = "DB"
 database_name = "pump-smart-control"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "8778395a-70fb-4e9a-a2f5-f0693d73f77a"
